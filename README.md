@@ -1,7 +1,9 @@
 # CtrlControl
 
+**Polski** | [English](README.en.md)
+
 Małe okienko „Skopiowane!” w prawym dolnym rogu ekranu, gdy zmieni się schowek (Ctrl+C).
-Python + PySide6, działa na Waylandzie (KDE) – schowek pilnuje `wl-paste --watch`, okno idzie przez XWayland.
+Python + PySide6, działa na Waylandzie (KDE) - schowek pilnuje `wl-paste --watch`, okno idzie przez XWayland.
 
 ## Zrzuty ekranu
 
